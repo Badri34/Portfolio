@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badri's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>CHINTHAPUDI BADRI</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <img src="assets/photo.jpg" alt="Badri Photo" class="profile-photo">
+        <h2 id="typewriter"></h2>
+        <p class="spotlight">Currently pursuing <strong>Full Stack Java Development</strong> at KodNest Institute, Bengaluru</p>
+        <a href="assets/resume.pdf" class="btn" target="_blank">📄 View Resume</a>
+        <a href="assets/resume.pdf" class="btn" download>⬇ Download Resume</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate software developer with strong skills in Java, SQL, HTML, CSS, and a growing knowledge in AI and Data Science. I enjoy solving complex problems and creating efficient, scalable solutions. My work spans from building interactive front-end web pages to designing robust back-end logic. I have worked on machine learning projects for healthcare as well as web-based applications for agriculture, aiming to create real-world impact through technology.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <h3>Programming Languages</h3>
+        <div class="skill-bar">
+            <span>Java</span>
+            <div class="bar"><div class="fill" data-level="90"></div></div>
+        </div>
+        <div class="skill-bar">
+            <span>Basics Python</span>
+            <div class="bar"><div class="fill" data-level="60"></div></div>
+        </div>
+        <div class="skill-bar">
+            <span>SQL</span>
+            <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+        <div class="skill-bar">
+            <span>HTML</span>
+            <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+        <div class="skill-bar">
+            <span>CSS</span>
+            <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+
+        <h3>Tools</h3>
+        <div class="skill-bar">
+            <span>VS Code</span>
+            <div class="bar"><div class="fill" data-level="85"></div></div>
+        </div>
+        <div class="skill-bar">
+            <span>Eclipse</span>
+            <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+
+        <h3>Internship</h3>
+        <p>Currently undergoing Java Full Stack Development training at KodNest Institute, Bengaluru.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <div class="front">
+                <h3>Multiple Disease Prediction</h3>
+            </div>
+            <div class="back">
+                <p>Machine learning model using Python to predict diseases from symptoms. Improves early diagnosis and decision-making.</p>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="front">
+                <h3>Smoke Detector IoT System</h3>
+            </div>
+            <div class="back">
+                <p>Arduino-based smoke detector with real-time alerts for fire hazard prevention.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="funfacts">
+        <h2>Fun Facts</h2>
+        <ul>
+            <li>☕ Coffee + Code = Magic</li>
+            <li>⚡ Built a smoke detection system that could save lives</li>
+            <li>💡 Believe in learning by doing</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form id="contactForm" action="https://formspree.io/f/FORM_ACTION_URL" method="POST" onsubmit="return sendWhatsApp();">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <input type="email" id="email" name="_replyto" placeholder="Your Email" required>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="social">
+            <a href="mailto:badrich345@gmail.com">📧 Email</a>
+            <a href="https://github.com/BADRI.CH" target="_blank">💻 GitHub</a>
+            <a href="https://linkedin.com/in/BADRI.CH" target="_blank">🔗 LinkedIn</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 CHINTHAPUDI BADRI | Designed by Badri</p>
+    </footer>
+</body>
+</html>
